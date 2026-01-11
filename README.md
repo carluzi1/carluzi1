@@ -1,5 +1,5 @@
 # 👋 Hi, I’m Carl  
-### Junior Data Analyst | Python • SQL • Excel • Power BI
+### Junior Data Analyst | Python • SQL • Excel • Power BI | Registered Mechanical Engineer
 
 ---
 
